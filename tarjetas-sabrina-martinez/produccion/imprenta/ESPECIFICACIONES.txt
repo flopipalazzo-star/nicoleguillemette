@@ -1,0 +1,42 @@
+TARJETA PERSONAL - DRA. SABRINA MARTINEZ
+=========================================
+
+MEDIDA
+- Final: 9 x 5 cm, horizontal, frente y dorso.
+- Los PDF vienen a 96 x 56 mm (incluye 3 mm de sangrado por lado).
+  TrimBox y BleedBox ya estan definidos en cada archivo.
+- Esquinas redondeadas (radio sugerido 3 mm, confirmar el que usen).
+
+ARCHIVOS (todos vectoriales, textos convertidos a curvas, sin imagenes)
+00_REFERENCIA_*          Como debe quedar (no es para imprimir).
+01_FRENTE_impresion      Solo el negro de fondo. Todo lo que se ve en
+                         dorado en la tarjeta va en stamping, NO en tinta.
+02_FRENTE_stamping       Zona a estampar, marcada en color dorado. El
+                         dorado del archivo es solo un MARCADOR: no se
+                         imprime. Representa el cliche / matriz.
+02b_..._negro100         El mismo arte en negro 100 %, por si prefieren
+                         ese formato para armar la matriz.
+03_DORSO_impresion       Dorso liso, impresion plana, sin efectos.
+
+COLOR (CMYK)
+- Fondo negro intenso:        C50 M40 Y40 K100
+- Blanco de textos y recuadro del QR: papel sin tinta (texto en reserva).
+- Gris de la leyenda:         K28
+- Modulos del QR:             K100 puro (sin negro compuesto, para que
+                              lea bien).
+
+ACABADOS
+- Frente: stamping (foil) dorado en SM, sol, nombre y especialidad.
+  Es UN solo color de foil, una sola matriz.
+- Dorso: liso, sin stamping ni barniz.
+- Laminado mate / soft touch en ambas caras (si es compatible con el
+  stamping).
+- Canto pintado en negro, o corte muy preciso, para que no se vea
+  borde blanco.
+
+PARA CONSULTAR / CONFIRMAR CON LA GRAFICA
+- Linea minima y tamano minimo de texto que aguanta el stamping (el sol
+  tiene rayos finos; la tipografia del nombre es serif fina).
+- QR: debe quedar plano, sin barniz encima. Minimo 17 mm.
+- Muestra fisica antes de la tirada completa.
+- Presupuesto por 100 y por 200 unidades, incluyendo la matriz.
