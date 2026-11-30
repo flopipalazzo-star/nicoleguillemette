@@ -40,3 +40,11 @@ PARA CONSULTAR / CONFIRMAR CON LA GRAFICA
 - QR: debe quedar plano, sin barniz encima. Minimo 17 mm.
 - Muestra fisica antes de la tirada completa.
 - Presupuesto por 100 y por 200 unidades, incluyendo la matriz.
+
+ALTERNATIVA DE DORSO (03b_DORSO_impresion_detalles_dorados)
+- Igual al dorso 03, pero los iconos y la leyenda "Escaneá para
+  escribirme" van en dorado plano de tinta (SIN brillo ni stamping):
+  C20 M33 Y65 K5. Los datos de contacto y el logo siguen en blanco.
+- Se consulta si la grafica puede imprimir ese dorado con buena
+  reserva sobre el negro, o si tiene tinta metalizada dorada
+  (por ej. Pantone 871).
