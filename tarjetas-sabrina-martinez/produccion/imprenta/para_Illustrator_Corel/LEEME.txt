@@ -1,0 +1,13 @@
+TARJETA DRA. SABRINA MARTINEZ - ARCHIVOS VECTORIALES
+Abren en Illustrator y Corel (EPS y PDF). SVG de respaldo.
+Todos los textos estan convertidos a curvas: no hacen falta tipografias.
+
+Tamano del archivo: 96 x 56 mm  = tarjeta 90 x 50 mm + 3 mm de sangrado por lado.
+El negro de fondo se extiende mas alla del corte.
+
+FRENTE_stamping_ORO_negro100   Arte del HOT STAMPING ORO (negro 100 %, vector).
+                               Es la zona a estampar: SM, sol, nombre y especialidad.
+FRENTE_impresion_negro         Fondo negro del frente (negro intenso C50 M40 Y40 K100).
+DORSO_impresion                Dorso: impresion plana. Los iconos y la leyenda
+                               "Escaneá para escribirme" van en dorado de tinta
+                               (C20 M33 Y65 K5). QR en K100.
